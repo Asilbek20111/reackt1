@@ -1,0 +1,28 @@
+/* .wid{
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    background-color: red;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.forma{
+
+} */
+
+body {
+    background-color: darkblue;
+    background-image: url('./img/i.png');
+    background-repeat: no-repeat;
+    background-size: cover
+    
+}
+
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
